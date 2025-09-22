@@ -1,0 +1,27 @@
+.circle-nav {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  margin: 50px auto;
+  background: #000000; /* black */
+}
+
+.circle-nav a {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #FFD700; /* gold */
+  color: #000000;
+  text-align: center;
+  line-height: 60px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Positioning each link (example with 4 items) */
+.circle-nav a:nth-child(1) { top: 0; left: 120px; }
+.circle-nav a:nth-child(2) { top: 120px; right: 0; }
+.circle-nav a:nth-child(3) { bottom: 0; left: 120px; }
+.circle-nav a:nth-child(4) { top: 120px; left: 0; }
